@@ -1,0 +1,21 @@
+{
+  "name": "ai-backend",
+  "version": "1.0.0",
+  "main": "server.cjs",
+  "scripts": {
+    "start": "node server.cjs",
+    "dev": "nodemon server.cjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "form-data": "^4.0.4",
+    "multer": "^2.0.2",
+    "node-fetch": "^3.3.2",
+    "replicate": "^0.25.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
